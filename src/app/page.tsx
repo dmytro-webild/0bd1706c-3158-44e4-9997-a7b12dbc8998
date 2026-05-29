@@ -88,7 +88,7 @@ export default function LandingPage() {
           handle: "@ReaderSarah",
           testimonial: "Ebook Haven has completely changed my reading life! The selection is incredible, and the app is so easy to use.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-woman-posing-yellow-jacket_23-2149020781.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-woman-posing-yellow-jacket_23-2149020781.jpg?_wi=1",
           imageAlt: "Sarah Johnson",
         },
         {
@@ -96,7 +96,7 @@ export default function LandingPage() {
           handle: "@BookwormMark",
           testimonial: "I love how quickly I can find new authors and dive into their work. The recommendations are always spot-on.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/confident-bearded-man-keeping-thumb-up-looking-happy-white-background-attractive-guy-smiling-camera-showing-approved-sign-isolated_574295-6108.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/confident-bearded-man-keeping-thumb-up-looking-happy-white-background-attractive-guy-smiling-camera-showing-approved-sign-isolated_574295-6108.jpg?_wi=1",
           imageAlt: "Mark Davis",
         },
         {
@@ -136,7 +136,7 @@ export default function LandingPage() {
           href: "#pricing",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/unrecognizable-woman-with-laptop-reading-book_23-2147779314.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/unrecognizable-woman-with-laptop-reading-book_23-2147779314.jpg?_wi=1"
       imageAlt="Person happily reading an ebook on a tablet"
       avatars={[
         {
@@ -223,7 +223,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-food-breakfast-wooden-table_53876-16232.jpg",
             imageAlt: "Personalized reading dashboard on a tablet",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-woman-with-laptop-reading-book_23-2147779314.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-woman-with-laptop-reading-book_23-2147779314.jpg?_wi=2",
           imageAlt: "smartphone showing ebook reader app",
         },
         {
@@ -237,7 +237,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/ebook-reader-pink-background_58702-6518.jpg",
             imageAlt: "Ebook search results on a smartphone",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-woman-posing-yellow-jacket_23-2149020781.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-woman-posing-yellow-jacket_23-2149020781.jpg?_wi=2",
           imageAlt: "smartphone showing ebook reader app",
         },
         {
@@ -251,7 +251,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/three-friends-reading-from-books-notebook-library_23-2149283377.jpg",
             imageAlt: "Tablet showing an online book discussion forum",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/confident-bearded-man-keeping-thumb-up-looking-happy-white-background-attractive-guy-smiling-camera-showing-approved-sign-isolated_574295-6108.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/confident-bearded-man-keeping-thumb-up-looking-happy-white-background-attractive-guy-smiling-camera-showing-approved-sign-isolated_574295-6108.jpg?_wi=2",
           imageAlt: "smartphone showing ebook reader app",
         },
       ]}
